@@ -1,0 +1,11 @@
+player 0 ROBO 35
+enemy 0 Enemy 91
+ally 0 Friend 92
+wall 0 X 30
+factory 0 F 93
+unknown 0 ? 90
+empty 0 _ 37
+
+enemy 1 Enemy 97
+wall 2 X 30
+status 3 stat 97

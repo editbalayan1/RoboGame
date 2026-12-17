@@ -1,0 +1,12 @@
+Up w
+Down s 
+Left a
+Right d 
+SelectFirst 1 
+SelectSecond 2 
+SelectThird 3 
+SelectFourth 4
+SwitchDisplayMode v 
+Save k 
+Load l 
+OpenMenu q
